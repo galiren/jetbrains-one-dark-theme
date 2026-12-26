@@ -1,4 +1,4 @@
-One Dark No Italic
+One Dark Plain
 
 This plugin package is based on upstream One Dark Theme v${upstreamVersion}.
 Fork version: v${forkVersion}

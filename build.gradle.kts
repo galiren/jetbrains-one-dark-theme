@@ -76,7 +76,8 @@ tasks {
         from("LICENSE") {
             into("META-INF")
         }
-        filesMatching("META-INF/NO-ITALIC-FORK.txt") {
+        from("src/main/templates") {
+            into("META-INF")
             expand(
                 "forkVersion" to providers.gradleProperty("pluginVersion").get(),
                 "upstreamVersion" to providers.gradleProperty("upstreamVersion").get(),

@@ -4,10 +4,10 @@
 
 ## [0.1.0] - 2026-12-26
 
-- Initial No Italic fork based on upstream One Dark Theme v6.2.5.
+- Initial Plain fork based on upstream One Dark Theme v6.2.5.
 - Remove all italic and bold-italic editor styles.
-- Add `No Italic` to the plugin and theme names.
-- Rename the release package to `one-dark-theme-no-italic-0.1.0.zip`.
+- Add `Plain` to the plugin and theme names.
+- Rename the release package to `one-dark-theme-plain-0.1.0.zip`.
 - Include the ISC License and upstream/fork version notice in the plugin package.
 
 ## [6.2.5] - 2026-06-29

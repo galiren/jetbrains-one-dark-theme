@@ -37,7 +37,7 @@ jobs:
       - name: Upload plugin package
         uses: actions/upload-artifact@v4
         with:
-          name: one-dark-theme-no-italic
+          name: one-dark-theme-plain
           path: build/distributions/*.zip
           if-no-files-found: error
 
@@ -51,7 +51,7 @@ jobs:
       - name: Download plugin package
         uses: actions/download-artifact@v4
         with:
-          name: one-dark-theme-no-italic
+          name: one-dark-theme-plain
           path: dist
 
       - name: Create or update tagged release
