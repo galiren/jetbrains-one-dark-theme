@@ -559,19 +559,19 @@
     <option name="DEBUGGER_INLINED_VALUES">
       <value>
         <option name="FOREGROUND" value="#5c6370"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="DEBUGGER_INLINED_VALUES_EXECUTION_LINE">
       <value>
         <option name="FOREGROUND" value="#5c6370"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="DEBUGGER_INLINED_VALUES_MODIFIED">
       <value>
         <option name="FOREGROUND" value="ff8c00"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="DEFAULT_ATTRIBUTE">
@@ -1210,7 +1210,7 @@
     <option name="KOTLIN_ABSTRACT_CLASS">
       <value>
         <option name="FOREGROUND" value="#e5c07b"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option baseAttributes="ANNOTATION_NAME_ATTRIBUTES" name="KOTLIN_ANNOTATION"/>
@@ -1225,13 +1225,13 @@
     <option name="KOTLIN_DYNAMIC_FUNCTION_CALL">
       <value>
         <option name="FOREGROUND" value="#61afef"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="KOTLIN_DYNAMIC_PROPERTY_CALL">
       <value>
         <option name="FOREGROUND" value="#e06c75"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="KOTLIN_ENUM_ENTRY">
@@ -1249,7 +1249,7 @@
     </option>
     <option name="KOTLIN_MUTABLE_VARIABLE">
       <value>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="KOTLIN_NAMED_ARGUMENT">
@@ -1270,7 +1270,7 @@
     <option name="KOTLIN_TYPE_ALIAS">
       <value>
         <option name="FOREGROUND" value="#e5c07b"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="KOTLIN_TYPE_PARAMETER">
@@ -1463,7 +1463,7 @@
     </option>
     <option name="MARKDOWN_ITALIC">
       <value>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="MARKDOWN_LINK_TITLE">
@@ -1604,7 +1604,7 @@
     <option name="PHP_ALIAS_REFERENCE">
       <value>
         <option name="FOREGROUND" value="#e5c07b"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="PHP_CONSTANT">
@@ -2397,7 +2397,7 @@
     <option name="org.rust.TYPE_ALIAS">
       <value>
         <option name="FOREGROUND" value="#e5c07b"/>
-        <option name="FONT_TYPE" value="2"/>
+        <option name="FONT_TYPE" value="0"/>
       </value>
     </option>
     <option name="org.rust.TYPE_PARAMETER">

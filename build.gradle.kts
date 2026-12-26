@@ -72,6 +72,12 @@ changelog {
 }
 
 tasks {
+    processResources {
+        from("LICENSE") {
+            into("META-INF")
+        }
+    }
+
     wrapper {
         gradleVersion = providers.gradleProperty("gradleVersion").get()
     }

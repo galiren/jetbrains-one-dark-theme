@@ -1,12 +1,24 @@
-# JetBrains One Dark Theme
+# JetBrains One Dark Theme (No-Italic Fork)
 
-[![JetBrains plugin version](https://img.shields.io/jetbrains/plugin/v/11938-one-dark-theme.svg)](https://plugins.jetbrains.com/plugin/11938-one-dark-theme)
-[![JetBrains plugin downloads](https://img.shields.io/jetbrains/plugin/d/11938-one-dark-theme.svg)](https://plugins.jetbrains.com/plugin/11938-one-dark-theme)
+[![Build](https://github.com/galiren/jetbrains-one-dark-theme/actions/workflows/build.yml/badge.svg?branch=no-italic)](https://github.com/galiren/jetbrains-one-dark-theme/actions/workflows/build.yml)
 
-[One Dark](https://github.com/atom/one-dark-syntax) theme for JetBrains.
+This repository is a `no-italic` fork of [one-dark/jetbrains-one-dark-theme](https://github.com/one-dark/jetbrains-one-dark-theme). It retains the One Dark colors and UI while removing all italic and bold-italic font styles from every editor color scheme. Bold weights and colors remain unchanged.
 
-![Code example](https://github.com/user-attachments/assets/f744c319-051b-4324-948d-3fbe3ae27584)
+## Install
 
-## Setup
+This fork is built by GitHub Actions and distributed through GitHub Releases:
 
-After installing the theme, go to `Preferences | Appearance & Behavior | Appearance` and select one of the new themes in the theme dropdown. Once you have selected one of the theme options, click the **OK** button to apply the changes so you can start enjoying One Dark Theme!
+1. Download the plugin ZIP from [Releases](https://github.com/galiren/jetbrains-one-dark-theme/releases). Use a versioned release for a fixed build or the rolling `Latest build` pre-release for the newest successful build.
+2. In a JetBrains IDE, open `Settings | Plugins`, click the gear icon, and choose **Install Plugin from Disk...**.
+3. Select the downloaded ZIP and restart the IDE if prompted.
+4. Go to `Preferences | Appearance & Behavior | Appearance` and select `One Dark`, `One Dark Islands`, `One Dark Vivid`, or `One Dark Vivid Islands`.
+
+All four theme variants in this fork disable italics.
+
+## License
+
+This fork is distributed under the original project's [ISC License](LICENSE), with the original copyright and attribution retained:
+
+> Copyright (c) 2025-2026, Mark Skelton
+
+The full license text and permission notice remain in the repository root and are included in packaged plugin builds at `META-INF/LICENSE`.
