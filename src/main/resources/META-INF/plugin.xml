@@ -1,13 +1,15 @@
 <idea-plugin>
-    <id>com.markskelton.one-dark-theme</id>
+    <id>me.galiren.one-dark-theme-plain</id>
     <name>One Dark Plain</name>
     <category>UI</category>
-    <vendor email="one-dark@mskelton.dev" url="https://github.com/one-dark/jetbrains-one-dark-theme">Mark Skelton</vendor>
+    <vendor url="https://github.com/galiren/jetbrains-one-dark-theme">galiren</vendor>
 
     <idea-version since-build="253.3"/>
 
     <description><![CDATA[
         <p>Plain fork of the One Dark theme for JetBrains. All italic and bold-italic font styles are removed.</p>
+        <br>
+        <p>Original theme by Mark Skelton (<a href="https://github.com/one-dark/jetbrains-one-dark-theme">one-dark/jetbrains-one-dark-theme</a>), licensed under the ISC License.</p>
         <br>
         <p>After installing the theme, go to Preferences | Appearance & Behavior | Appearance and select one of the Plain themes from the list.</p>
         <br>
@@ -17,9 +19,9 @@
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <themeProvider id="f92a0fa7-1a98-47cd-b5cb-78ff67e6f4f3" path="/one_dark.theme.json"/>
-        <themeProvider id="71b26d33-3d44-42f4-8166-31b17c762b32" path="/one_dark_islands.theme.json"/>
-        <themeProvider id="4b6007f7-b596-4ee2-96f9-968d3d3eb392" path="/one_dark_vivid.theme.json"/>
-        <themeProvider id="a109ba15-600a-476f-b7cc-46d832daba9d" path="/one_dark_islands_vivid.theme.json"/>
+        <themeProvider id="5fee056a-94f3-44f0-ba5d-bb6d8167d1bb" path="/one_dark.theme.json"/>
+        <themeProvider id="a8be55ea-98fe-42d8-b76f-f187c51f9261" path="/one_dark_islands.theme.json"/>
+        <themeProvider id="83847b20-1c35-41fe-a5bc-3cfb8cb8c20b" path="/one_dark_vivid.theme.json"/>
+        <themeProvider id="a384d6b5-35a1-416d-9cf0-8b13ba49203c" path="/one_dark_islands_vivid.theme.json"/>
     </extensions>
 </idea-plugin>
