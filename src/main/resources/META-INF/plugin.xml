@@ -1,15 +1,17 @@
 <idea-plugin>
     <id>com.markskelton.one-dark-theme</id>
-    <name>One Dark Theme</name>
+    <name>One Dark No Italic</name>
     <category>UI</category>
     <vendor email="one-dark@mskelton.dev" url="https://github.com/one-dark/jetbrains-one-dark-theme">Mark Skelton</vendor>
 
     <idea-version since-build="253.3"/>
 
     <description><![CDATA[
-        <p>One Dark theme for JetBrains.</p>
+        <p>No Italic fork of the One Dark theme for JetBrains. All italic and bold-italic font styles are removed.</p>
         <br>
-        <p>After installing the theme, go to Preferences | Appearance & Behavior | Appearance and select the One Dark theme (or Islands variant) from the list.</p>
+        <p>After installing the theme, go to Preferences | Appearance & Behavior | Appearance and select one of the No Italic themes from the list.</p>
+        <br>
+        <p>The upstream baseline and fork version are recorded in META-INF/NO-ITALIC-FORK.txt inside the plugin package.</p>
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>

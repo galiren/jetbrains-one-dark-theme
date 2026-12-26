@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-26
+
+- Initial No Italic fork based on upstream One Dark Theme v6.2.5.
+- Remove all italic and bold-italic editor styles.
+- Add `No Italic` to the plugin and theme names.
+- Rename the release package to `one-dark-theme-no-italic-0.1.0.zip`.
+- Include the ISC License and upstream/fork version notice in the plugin package.
+
 ## [6.2.5] - 2026-06-29
 
 - Reduce inlay hint brightness to better match Darcula-style grays ([#397](https://github.com/one-dark/jetbrains-one-dark-theme/issues/397))
@@ -455,7 +463,8 @@ Thanks @tulongxCodes for the report of this issue!
 - Publish using Travis CI
 - Add JARs to GitHub releases for manual installation
 
-[Unreleased]: https://github.com/one-dark/jetbrains-one-dark-theme/compare/v6.2.5...HEAD
+[Unreleased]: https://github.com/galiren/jetbrains-one-dark-theme/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/galiren/jetbrains-one-dark-theme/releases/tag/v0.1.0
 [6.2.5]: https://github.com/one-dark/jetbrains-one-dark-theme/compare/v6.2.4...v6.2.5
 [6.2.4]: https://github.com/one-dark/jetbrains-one-dark-theme/compare/v6.2.3...v6.2.4
 [6.2.3]: https://github.com/one-dark/jetbrains-one-dark-theme/compare/v6.2.2...v6.2.3

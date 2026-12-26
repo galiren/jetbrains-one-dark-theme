@@ -1,0 +1,10 @@
+One Dark No Italic
+
+This plugin package is based on upstream One Dark Theme v${upstreamVersion}.
+Fork version: v${forkVersion}
+Fork repository: https://github.com/galiren/jetbrains-one-dark-theme
+
+This fork removes all italic and bold-italic font styles from the bundled editor
+color schemes while preserving the original colors, UI, and bold font weights.
+
+License: ISC. See META-INF/LICENSE for the full license and copyright notice.
